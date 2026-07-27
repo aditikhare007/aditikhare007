@@ -42,7 +42,7 @@ My work focuses on:
 
 ## 📚 Publications & Knowledge Work  
 
-### 🔷 *Generative AI Application Integration Patterns* — Contributor  
+### 🔷Featured Contributor on Book *Generative AI Application Integration Patterns* 
 
 [![Buy on Amazon](https://img.shields.io/badge/Buy%20on-Amazon-black?style=for-the-badge&logo=amazon)](https://www.amazon.in/dp/1835887600)
 
