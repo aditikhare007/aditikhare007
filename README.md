@@ -5,7 +5,7 @@ Architecting and scaling **production-grade AI systems globally** — Championed
 
 ---
 
-## 🌐 Presence  
+## 🌐 Global Presence  
 
 🌐 Website: [aditikhare.com](https://aditikhare.com)  
 🔗 GitHub: [aditikhare007](https://github.com/aditikhare007)  
